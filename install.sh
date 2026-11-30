@@ -1,13 +1,13 @@
 #!/usr/bin/env sh
 # ==============================================================================
 # Sentinela HIDS - Script de Instalação Automatizado (Linux & macOS)
-# Repositório: https://github.com/SirEntr0pyy/sentimela
+# Repositório: https://github.com/migueltheman/sentimela
 # Licença: MIT
 # ==============================================================================
 
 set -e
 
-REPO="SirEntr0pyy/sentimela"
+REPO="migueltheman/sentimela"
 BINARY_NAME="sentinela"
 
 # Cores para o terminal (compatível com POSIX sh e dash)

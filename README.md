@@ -7,8 +7,8 @@ Fork do [Sentinela de Salvador Pontes / teizinh](https://github.com/teizinh/sent
 honeypots e deteção de sondagens em Rust, com **central multi-host, journal
 persistente e painel de terminal no mesmo executável**.
 
-[Actions](https://github.com/SirEntr0pyy/sentimela/actions) ·
-[Releases](https://github.com/SirEntr0pyy/sentimela/releases) ·
+[Actions](https://github.com/migueltheman/sentimela/actions) ·
+[Releases](https://github.com/migueltheman/sentimela/releases) ·
 [Licença MIT](LICENSE)
 
 ## A competição teve uma atualização
@@ -202,7 +202,7 @@ não executa bloqueios de firewall.
 
 ## Instalar e compilar
 
-Os instaladores apontam para as [releases deste fork](https://github.com/SirEntr0pyy/sentimela/releases).
+Os instaladores apontam para as [releases deste fork](https://github.com/migueltheman/sentimela/releases).
 Novas funcionalidades só chegam a esses downloads depois de publicar uma
 release com os respetivos pacotes.
 
@@ -237,7 +237,7 @@ real com pseudo-terminais, incluindo pesquisa, detalhes, resize e restauro.
 Actions executa testes e builds para Linux, Windows e macOS. Os testes de
 pseudo-terminal são de Linux. A release Apple Silicon é compilada num runner
 Intel; não equivale a um teste de execução em ARM64.
-Consulta o resultado efetivo de cada run no [Actions](https://github.com/SirEntr0pyy/sentimela/actions):
+Consulta o resultado efetivo de cada run no [Actions](https://github.com/migueltheman/sentimela/actions):
 uma matriz configurada não significa que os runners estejam disponíveis.
 
 Para publicar: atualiza Cargo.toml e Cargo.lock, faz commit e envia a tag
@@ -248,5 +248,5 @@ manual. Não publica automaticamente só por fazer push a main.
 ## Créditos
 
 Projeto original por [Salvador Pontes / teizinh](https://github.com/teizinh).
-Fork por [SirEntr0pyy](https://github.com/SirEntr0pyy).
+Fork por [migueltheman](https://github.com/migueltheman).
 A rivalidade é amigável. O código continua sob [MIT](LICENSE).
